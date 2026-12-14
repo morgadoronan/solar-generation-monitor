@@ -2,7 +2,7 @@ name: Solar Monthly
 
 on:
   schedule:
-    - cron: "43 10 1 * *"
+    - cron: "44 10 1 * *"
   workflow_dispatch:
     inputs:
       dry_run:

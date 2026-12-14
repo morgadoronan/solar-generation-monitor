@@ -2,7 +2,7 @@ name: Solar Monitor
 
 on:
   schedule:
-    - cron: "7,37 9-21 * * *"
+    - cron: "8,38 9-21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
